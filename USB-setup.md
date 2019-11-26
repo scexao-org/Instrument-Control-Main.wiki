@@ -1,6 +1,4 @@
 
-# USB setup
-
 
 
 ## 1. USB-FS (Full-Speed) memory size
