@@ -10,7 +10,7 @@ Configuring SCExAO Instrumcent Control Main computer.
 
 ## 2. OS and Configuration
 
-- [USB setup](https://github.com/scexao-org/Instrument-Control-Main/wiki/USB-seup)
+- [USB setup](https://github.com/scexao-org/Instrument-Control-Main/wiki/USB-setup)
 
 ## 3. Software Installs
 
