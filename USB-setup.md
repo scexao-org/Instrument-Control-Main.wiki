@@ -42,7 +42,9 @@ You can find more info on USB-FS here :
 https://www.flir.com/support-center/iis/machine-vision/application-note/understanding-usbfs-on-linux/
 
 
-#2. Disabling USB autosuspend
+---
+
+## 2. Disabling USB autosuspend
 
  As a reminder, this parameter allows UNIX to switch off power giving to USB ports if it thinks it takes unnecessary power. I detail below the way to disable it.
 Long story short, it seems that we don't have any "NO STATUS SENT" issue. So far, all zabers are responding fine, and everything is smooth.
