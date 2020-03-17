@@ -79,6 +79,6 @@ Finally, restart Ubuntu.
 
 After reboot, check the value of the autosuspend parameter with :
 
-	$ cat /sys/module/usdcore/parameters/autosuspend
+	$ cat /sys/module/usbcore/parameters/autosuspend
 
 Should now return -1.
