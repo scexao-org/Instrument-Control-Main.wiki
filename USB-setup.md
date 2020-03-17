@@ -54,7 +54,7 @@ Here is the way to enable/disable the autosuspend:
 
 First, to check if autosuspend is disabled or enabled, type:
 
-	$ cat /sys/module/usdcore/parameters/autosuspend
+	$ cat /sys/module/usbcore/parameters/autosuspend
 
 If the return value is 2, then autosuspend is ENABLED.
 If the return value is -1 then autosuspend is DISABLED.
